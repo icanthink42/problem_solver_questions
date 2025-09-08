@@ -1,0 +1,15 @@
+# Example numerical question
+type = "numerical"
+
+[question]
+question = """
+The acceleration of an object as a function of time is given by
+a(t) = (3.00 m/s³)t, where t is in seconds.
+
+If the object has a velocity 1.00m/s at time t=1.00s,
+what is the displacement of the object between time t=2.00s and time t = 4.00s in meters?
+"""
+type = "float"
+answers = [
+    { value = "27.0", tolerance = 0.01 }
+]
