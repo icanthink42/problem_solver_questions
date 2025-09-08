@@ -1,0 +1,18 @@
+type = "numerical"
+
+[question]
+question = """
+The components of vector B are:
+Bx = -8.9
+By = -2.3
+
+And the components of vector C are:
+Cx = -2.3
+Cy = +4.2
+
+What is the angle (less than 180 degrees) between vectors B and C?
+"""
+type = "int"
+answers = [
+    { value = "75.7", tolerance = 0.5 },
+]
