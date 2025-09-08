@@ -1,4 +1,3 @@
-# Example multiple choice question
 type = "multiple_choice"
 
 [question]
